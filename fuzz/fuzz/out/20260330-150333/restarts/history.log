@@ -1,0 +1,2 @@
+20260330-150413 reason=qemu_dead:00-get-msr.case
+20260330-150413 action=loadvm-failed

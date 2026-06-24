@@ -1,0 +1,143 @@
+[   15.982348] pkvm random call func_id 66 case_id=0
+[   15.982638] BUG: kernel NULL pointer dereference, address: 000000000000009a
+[   15.982952] #PF: supervisor read access in kernel mode
+[   15.983189] #PF: error_code(0x0000) - not-present page
+[   15.983428] PGD 0 P4D 0 
+[   15.983551] Oops: Oops: 0000 [#1] PREEMPT SMP NOPTI
+[   15.983775] CPU: 4 UID: 0 PID: 751 Comm: vmm Not tainted 6.12.0+ #105
+[   15.984066] Hardware name: QEMU Standard PC (Q35 + ICH9, 2009), BIOS rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org 04/01/2014
+[   15.984569] RIP: 0010:kvm_lapic_find_highest_irr+0x11/0x60
+[   15.984820] Code: 2e 0f 1f 84 00 00 00 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 f3 0f 1e fa 0f 1f 44 00 00 55 48 8b 87 10 02 00 00 <80> b8 9a 00 00 00 00 48 89 e5 74 2c 48 8b 88 a8 00 00 00 b8 e0 00
+[   15.985740] RSP: 0018:ffffc90002c53a90 EFLAGS: 00010046
+[   15.986029] RAX: 0000000000000000 RBX: 0000000000000042 RCX: 0000000000000027
+[   15.986432] RDX: 0000000000000000 RSI: 0000000000000001 RDI: ffff8881209cc700
+[   15.986829] RBP: ffffc90002c53ac0 R08: 0000000000000000 R09: 0000000000000003
+[   15.987228] R10: ffffc90002c53938 R11: ffffffff83ce7288 R12: ffff8881209cc700
+[   15.987626] R13: ffff8881209cc700 R14: ffff88810380cd40 R15: 0000000000000004
+[   15.988032] FS:  00007f0187327740(0000) GS:ffff888461800000(0000) knlGS:0000000000000000
+[   15.988486] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[   15.988811] CR2: 000000000000009a CR3: 0000000141b54000 CR4: 0000000000750ef0
+[   15.989213] PKRU: 55555554
+[   15.989372] Call Trace:
+[   15.989517]  <TASK>
+[   15.989660]  ? show_regs+0x68/0x80
+[   15.989858]  ? __die+0x28/0x70
+[   15.990035]  ? page_fault_oops+0x176/0x4f0
+[   15.990267]  ? _prb_read_valid+0x28d/0x310
+[   15.990506]  ? do_user_addr_fault+0x30f/0x670
+[   15.990758]  ? exc_page_fault+0x7b/0x1a0
+[   15.990982]  ? asm_exc_page_fault+0x2b/0x30
+[   15.991228]  ? kvm_lapic_find_highest_irr+0x11/0x60
+[   15.991543]  ? pkvm_sync_pir_to_irr+0xa8/0x130
+[   15.991749]  random_call+0x298/0x7d0
+[   15.991914]  pkvm_vcpu_run+0xf9/0x4a0
+[   15.992082]  kvm_arch_vcpu_ioctl_run+0xbb7/0x1690
+[   15.992297]  kvm_vcpu_ioctl+0x360/0x9b0
+[   15.992475]  ? do_syscall_64+0x8e/0x190
+[   15.992650]  __x64_sys_ioctl+0x99/0xd0
+[   15.992822]  x64_sys_call+0xa51/0x1f30
+[   15.992994]  do_syscall_64+0x82/0x190
+[   15.993161]  ? do_syscall_64+0x8e/0x190
+[   15.993339]  ? __wake_up+0x49/0x60
+[   15.993498]  ? syscall_exit_to_user_mode+0x52/0x220
+[   15.993735]  ? do_syscall_64+0x8e/0x190
+[   15.993911]  ? ksys_write+0x77/0x100
+[   15.994076]  ? syscall_exit_to_user_mode+0x52/0x220
+[   15.994298]  ? do_syscall_64+0x8e/0x190
+[   15.994494]  ? exc_page_fault+0x8c/0x1a0
+[   15.994683]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[   15.994917] RIP: 0033:0x7f018711a9bf
+[   15.995084] Code: 00 48 89 44 24 18 31 c0 48 8d 44 24 60 c7 04 24 10 00 00 00 48 89 44 24 08 48 8d 44 24 20 48 89 44 24 10 b8 10 00 00 00 0f 05 <41> 89 c0 3d 00 f0 ff ff 77 1f 48 8b 44 24 18 64 48 2b 04 25 28 00
+[   15.995926] RSP: 002b:00007fff96a69eb0 EFLAGS: 00000246 ORIG_RAX: 0000000000000010
+[   15.996269] RAX: ffffffffffffffda RBX: 0000000000000000 RCX: 00007f018711a9bf
+[   15.996596] RDX: 0000000000000000 RSI: 000000000000ae80 RDI: 0000000000000005
+[   15.996918] RBP: 00007fff96a6a160 R08: 0000000000000000 R09: 00007fff96a69de6
+[   15.997241] R10: 0000000000000000 R11: 0000000000000246 R12: 00007fff96a6a278
+[   15.997566] R13: 0000558d4a4c37ce R14: 0000558d4a4c5d48 R15: 00007f0187376040
+[   15.997908]  </TASK>
+[   15.998011] Modules linked in:
+[   15.998155] CR2: 000000000000009a
+[   15.998312] ---[ end trace 0000000000000000 ]---
+[   15.998527] RIP: 0010:kvm_lapic_find_highest_irr+0x11/0x60
+[   15.998779] Code: 2e 0f 1f 84 00 00 00 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 f3 0f 1e fa 0f 1f 44 00 00 55 48 8b 87 10 02 00 00 <80> b8 9a 00 00 00 00 48 89 e5 74 2c 48 8b 88 a8 00 00 00 b8 e0 00
+[   15.999614] RSP: 0018:ffffc90002c53a90 EFLAGS: 00010046
+[   15.999855] RAX: 0000000000000000 RBX: 0000000000000042 RCX: 0000000000000027
+[   16.000177] RDX: 0000000000000000 RSI: 0000000000000001 RDI: ffff8881209cc700
+[   16.000503] RBP: ffffc90002c53ac0 R08: 0000000000000000 R09: 0000000000000003
+[   16.000825] R10: ffffc90002c53938 R11: ffffffff83ce7288 R12: ffff8881209cc700
+[   16.001146] R13: ffff8881209cc700 R14: ffff88810380cd40 R15: 0000000000000004
+[   16.001472] FS:  00007f0187327740(0000) GS:ffff888461800000(0000) knlGS:0000000000000000
+[   16.001851] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[   16.002113] CR2: 000000000000009a CR3: 0000000141b54000 CR4: 0000000000750ef0
+[   16.002438] PKRU: 55555554
+[   16.002566] note: vmm[751] exited with irqs disabled
+[   16.002800] note: vmm[751] exited with preempt_count 1
+[   19.962300] clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1852036733 wd_nsec: 1852036855
+[   19.970539] pkvm: test memcache with page 120b8a000
+[   19.970832] pkvm: test memcache with page 103eae000
+[   19.971122] pkvm: test memcache with page 121460000
+[   19.971409] pkvm: test memcache with page 121461000
+[   19.971694] pkvm: test memcache with page 121462000
+[   19.971971] pkvm: test memcache with page 121463000
+[   19.972254] pkvm: test memcache with page 121464000
+[   19.972539] pkvm: test memcache with page 121465000
+[   19.972859] ------------[ cut here ]------------
+[   19.973116] WARNING: CPU: 4 PID: 751 at arch/x86/kernel/fpu/core.c:264 fpu_free_guest_fpstate+0x3d/0x50
+[   19.973651] Modules linked in:
+[   19.973826] CPU: 4 UID: 0 PID: 751 Comm: vmm Tainted: G      D            6.12.0+ #105
+[   19.974268] Tainted: [D]=DIE
+[   19.974441] Hardware name: QEMU Standard PC (Q35 + ICH9, 2009), BIOS rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org 04/01/2014
+[   19.975054] RIP: 0010:fpu_free_guest_fpstate+0x3d/0x50
+[   19.975334] Code: b6 50 20 83 e2 0b 80 fa 03 75 1f 55 48 c7 47 20 00 00 00 00 48 89 c7 48 89 e5 e8 ae 3e 39 00 5d c3 cc cc cc cc c3 cc cc cc cc <0f> 0b c3 cc cc cc cc 66 66 2e 0f 1f 84 00 00 00 00 00 90 90 90 90
+[   19.976339] RSP: 0018:ffffc90002c53d58 EFLAGS: 00010202
+[   19.976627] RAX: ffffc90001bd5000 RBX: ffff8881209cc700 RCX: 00000000000a6004
+[   19.977028] RDX: 000000000000000b RSI: 0000000000041560 RDI: ffff8881209ccea8
+[   19.977426] RBP: ffffc90002c53d70 R08: ffff888102745000 R09: 0000000000000da8
+[   19.977832] R10: 0000000000000000 R11: 00000000000007e0 R12: ffff888120951128
+[   19.978226] R13: ffff888120950000 R14: ffff88810025c920 R15: dead000000000100
+[   19.978638] FS:  0000000000000000(0000) GS:ffff888461800000(0000) knlGS:0000000000000000
+[   19.979077] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[   19.979394] CR2: 000000000000009a CR3: 000000010302c000 CR4: 0000000000750ef0
+[   19.979796] PKRU: 55555554
+[   19.979948] Call Trace:
+[   19.980088]  <TASK>
+[   19.980215]  ? show_regs+0x68/0x80
+[   19.980417]  ? __warn+0x91/0x140
+[   19.980603]  ? fpu_free_guest_fpstate+0x3d/0x50
+[   19.980860]  ? report_bug+0x175/0x1a0
+[   19.981071]  ? handle_bug+0x60/0xa0
+[   19.981268]  ? exc_invalid_op+0x1c/0x70
+[   19.981485]  ? asm_exc_invalid_op+0x1f/0x30
+[   19.981753]  ? fpu_free_guest_fpstate+0x3d/0x50
+[   19.982004]  ? kvm_arch_vcpu_destroy+0x5d/0xf0
+[   19.982261]  kvm_destroy_vcpus+0x64/0x100
+[   19.982486]  kvm_arch_destroy_vm+0xc5/0x1c0
+[   19.982716]  kvm_destroy_vm+0x1a0/0x2f0
+[   19.982930]  kvm_put_kvm+0x2e/0x50
+[   19.983122]  kvm_vm_release+0x22/0x30
+[   19.983330]  __fput+0xe3/0x2b0
+[   19.983502]  ____fput+0x19/0x20
+[   19.983681]  task_work_run+0x61/0xa0
+[   19.983890]  do_exit+0x311/0xaf0
+[   19.984079]  ? _printk+0x64/0x80
+[   19.984270]  make_task_dead+0x85/0x160
+[   19.984484]  rewind_stack_and_make_dead+0x16/0x20
+[   19.984748] RIP: 0033:0x7f018711a9bf
+[   19.984951] Code: Unable to access opcode bytes at 0x7f018711a995.
+[   19.985291] RSP: 002b:00007fff96a69eb0 EFLAGS: 00000246 ORIG_RAX: 0000000000000010
+[   19.985729] RAX: ffffffffffffffda RBX: 0000000000000000 RCX: 00007f018711a9bf
+[   19.986127] RDX: 0000000000000000 RSI: 000000000000ae80 RDI: 0000000000000005
+[   19.986532] RBP: 00007fff96a6a160 R08: 0000000000000000 R09: 00007fff96a69de6
+[   19.986920] R10: 0000000000000000 R11: 0000000000000246 R12: 00007fff96a6a278
+[   19.987313] R13: 0000558d4a4c37ce R14: 0000558d4a4c5d48 R15: 00007f0187376040
+[   19.987713]  </TASK>
+[   19.987841] ---[ end trace 0000000000000000 ]---
+[   19.988109] Oops: general protection fault, probably for non-canonical address 0xdead000000000110: 0000 [#2] PREEMPT SMP NOPTI
+[   19.988745] CPU: 4 UID: 0 PID: 751 Comm: vmm Tainted: G      D W          6.12.0+ #105
+[   19.989190] Tainted: [D]=DIE, [W]=WARN
+[   19.989404] Hardware name: QEMU Standard PC (Q35 + ICH9, 2009), BIOS rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org 04/01/2014
+[   19.990043] RIP: 0010:__schedule+0x5b0/0xbf0
+[   19.990290] Code: 48 c7 c7 92 e4 99 82 c6 05 12 88 eb 01 01 e8 17 f9 1d ff 0f 0b e9 e5 fa ff ff 4d 8b b5 c0 03 00 00 4d 85 f6 0f 84 a0 fd ff ff <49> 8b 46 10 4c 89 f7 48 89 de 48 8b 40 08 ff d0 0f 1f 00 4d 8b 36
+[   19.991334] RSP: 0018:ffffc90002c53c60 EFLAGS: 00010086
+[   19.991632] RAX: 0000000032eafc9e RBX: ffff888100983380 RCX: 0000000000000001
+[   19.992028] RDX: 0000000a32eafc9e RSI: 0000000000000001

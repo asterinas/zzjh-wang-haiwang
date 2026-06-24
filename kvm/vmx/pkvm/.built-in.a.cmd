@@ -1,0 +1,1 @@
+savedcmd_arch/x86/kvm/vmx/pkvm/built-in.a := rm -f arch/x86/kvm/vmx/pkvm/built-in.a;  printf "arch/x86/kvm/vmx/pkvm/%s " pkvm_host.o pkvm.o pkvm_debugfs.o ../pkvm_high.o debug.o hyp/built-in.a | xargs ar cDPrST arch/x86/kvm/vmx/pkvm/built-in.a

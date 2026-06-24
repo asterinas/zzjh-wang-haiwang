@@ -1,0 +1,1 @@
+00-get-msr.case case_id=1 func_id=15 func=fake_pkvm_get_msr status=qemu_dead

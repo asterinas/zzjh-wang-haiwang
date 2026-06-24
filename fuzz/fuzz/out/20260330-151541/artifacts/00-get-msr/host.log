@@ -1,0 +1,1091 @@
+make[1]: 进入目录“/home/dell/paper/pkvm-ia/work”
+
+
+KASLR disabled: 'nokaslr' on cmdline.
+
+[    0.000000] Linux version 6.12.0+ (n1ptune@4dc221400571) (gcc (Ubuntu 12.3.0-1ubuntu1~22.04) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #92 SMP PREEMPT_DYNAMIC Mon Mar 30 13:13:39 CST 2026
+[    0.000000] Command line: root=/dev/sda2 console=ttyS0,115200n8 earlyprintk=ttyS0,115200n8 kvm-intel.pkvm=1 nokaslr systemd.mask=NetworkManager-wait-online.service systemd.mask=systemd-networkd-wait-online.service
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000007ffdefff] usable
+[    0.000000] BIOS-e820: [mem 0x000000007ffdf000-0x000000007fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000b0000000-0x00000000bfffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fed1c000-0x00000000fed1ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000feffc000-0x00000000feffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000100000000-0x000000047fffffff] usable
+[    0.000000] printk: legacy bootconsole [earlyser0] enabled
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] APIC: Static calls initialized
+[    0.000000] SMBIOS 2.8 present.
+[    0.000000] DMI: QEMU Standard PC (Q35 + ICH9, 2009), BIOS rel-1.17.0-0-gb52ca86e094d-prebuilt.qemu.org 04/01/2014
+[    0.000000] DMI: Memory slots populated: 1/1
+[    0.000000] Hypervisor detected: KVM
+[    0.000000] kvm-clock: Using msrs 4b564d01 and 4b564d00
+[    0.000000] kvm-clock: using sched offset of 680168571 cycles
+[    0.000288] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.001185] tsc: Detected 2112.000 MHz processor
+[    0.001583] last_pfn = 0x480000 max_arch_pfn = 0x400000000
+[    0.001902] MTRR map: 4 entries (3 fixed + 1 variable; max 19), built from 8 variable MTRRs
+[    0.002358] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[    0.002761] last_pfn = 0x7ffdf max_arch_pfn = 0x400000000
+[    0.005020] found SMP MP-table at [mem 0x000f54b0-0x000f54bf]
+[    0.005342] Using GB pages for direct mapping
+[    0.005583] Incomplete global flushes, disabling PCID
+[    0.005875] ACPI: Early table checksum verification disabled
+[    0.006487] ACPI: RSDP 0x00000000000F52B0 000014 (v00 BOCHS )
+[    0.006811] ACPI: RSDT 0x000000007FFE263E 00003C (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.007279] ACPI: FACP 0x000000007FFE2386 0000F4 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.007748] ACPI: DSDT 0x000000007FFE0040 002346 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.008213] ACPI: FACS 0x000000007FFE0000 000040
+[    0.008466] ACPI: APIC 0x000000007FFE247A 0000B0 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.008934] ACPI: HPET 0x000000007FFE252A 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.009402] ACPI: MCFG 0x000000007FFE2562 00003C (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.009869] ACPI: DMAR 0x000000007FFE259E 000078 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.010334] ACPI: WAET 0x000000007FFE2616 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.010802] ACPI: Reserving FACP table memory at [mem 0x7ffe2386-0x7ffe2479]
+[    0.011312] ACPI: Reserving DSDT table memory at [mem 0x7ffe0040-0x7ffe2385]
+[    0.011705] ACPI: Reserving FACS table memory at [mem 0x7ffe0000-0x7ffe003f]
+[    0.012091] ACPI: Reserving APIC table memory at [mem 0x7ffe247a-0x7ffe2529]
+[    0.012475] ACPI: Reserving HPET table memory at [mem 0x7ffe252a-0x7ffe2561]
+[    0.012861] ACPI: Reserving MCFG table memory at [mem 0x7ffe2562-0x7ffe259d]
+[    0.013245] ACPI: Reserving DMAR table memory at [mem 0x7ffe259e-0x7ffe2615]
+[    0.013632] ACPI: Reserving WAET table memory at [mem 0x7ffe2616-0x7ffe263d]
+[    0.014183] No NUMA configuration found
+[    0.014395] Faking a node at [mem 0x0000000000000000-0x000000047fffffff]
+[    0.014781] NODE_DATA(0) allocated [mem 0x47ffd3680-0x47fffdfff]
+[    0.015222] Zone ranges:
+[    0.015367]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[    0.015725]   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+[    0.016071]   Normal   [mem 0x0000000100000000-0x000000047fffffff]
+[    0.016415]   Device   empty
+[    0.016582] Movable zone start for each node
+[    0.016817] Early memory node ranges
+[    0.017014]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.017357]   node   0: [mem 0x0000000000100000-0x000000007ffdefff]
+[    0.017701]   node   0: [mem 0x0000000100000000-0x000000047fffffff]
+[    0.018044] Initmem setup node 0 [mem 0x0000000000001000-0x000000047fffffff]
+[    0.018605] On node 0, zone DMA: 1 pages in unavailable ranges
+[    0.018940] On node 0, zone DMA: 97 pages in unavailable ranges
+[    0.022762] On node 0, zone Normal: 33 pages in unavailable ranges
+[    0.023310] ACPI: PM-Timer IO Port: 0x608
+[    0.023539] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[    0.023874] IOAPIC[0]: apic_id 0, version 17, address 0xfec00000, GSI 0-23
+[    0.024250] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[    0.024599] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[    0.024960] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.025322] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[    0.025694] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[    0.026068] ACPI: Using ACPI (MADT) for SMP configuration information
+[    0.026420] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[    0.026704] TSC deadline timer available
+[    0.026920] CPU topo: Max. logical packages:   1
+[    0.027172] CPU topo: Max. logical dies:       1
+[    0.027424] CPU topo: Max. dies per package:   1
+[    0.027679] CPU topo: Max. threads per core:   1
+[    0.027933] CPU topo: Num. cores per package:     8
+[    0.028201] CPU topo: Num. threads per package:   8
+[    0.028469] CPU topo: Allowing 8 present CPUs plus 0 hotplug CPUs
+[    0.028817] kvm-guest: APIC: eoi() replaced with kvm_guest_apic_eoi_write()
+[    0.029207] kvm-guest: KVM setup pv remote TLB flush
+[    0.029484] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[    0.029899] PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x0009ffff]
+[    0.030317] PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x000effff]
+[    0.030738] PM: hibernation: Registered nosave memory: [mem 0x000f0000-0x000fffff]
+[    0.031163] PM: hibernation: Registered nosave memory: [mem 0x7ffdf000-0x7fffffff]
+[    0.031593] PM: hibernation: Registered nosave memory: [mem 0x80000000-0xafffffff]
+[    0.032022] PM: hibernation: Registered nosave memory: [mem 0xb0000000-0xbfffffff]
+[    0.032449] PM: hibernation: Registered nosave memory: [mem 0xc0000000-0xfed1bfff]
+[    0.032873] PM: hibernation: Registered nosave memory: [mem 0xfed1c000-0xfed1ffff]
+[    0.033289] PM: hibernation: Registered nosave memory: [mem 0xfed20000-0xfeffbfff]
+[    0.033704] PM: hibernation: Registered nosave memory: [mem 0xfeffc000-0xfeffffff]
+[    0.034116] PM: hibernation: Registered nosave memory: [mem 0xff000000-0xfffbffff]
+[    0.034531] PM: hibernation: Registered nosave memory: [mem 0xfffc0000-0xffffffff]
+[    0.034945] [mem 0xc0000000-0xfed1bfff] available for PCI devices
+[    0.035278] Booting paravirtualized kernel on KVM
+[    0.035538] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[    0.036111] kvm [0]: Reserved 228 MiB at 0x461a00000
+[    0.036386] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:8 nr_cpu_ids:8 nr_node_ids:1
+[    0.037290] percpu: Embedded 72 pages/cpu s258048 r8192 d28672 u524288
+[    0.037687] kvm-guest: PV spinlocks disabled, no host support
+[    0.038011] Kernel command line: root=/dev/sda2 console=ttyS0,115200n8 earlyprintk=ttyS0,115200n8 kvm-intel.pkvm=1 nokaslr systemd.mask=NetworkManager-wait-online.service systemd.mask=systemd-networkd-wait-online.service
+[    0.039163] Unknown kernel command line parameters "nokaslr", will be passed to user space.
+[    0.039641] random: crng init done
+[    0.041470] Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[    0.042855] Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[    0.043361] Fallback order for Node 0: 0 
+[    0.043363] Built 1 zonelists, mobility grouping on.  Total pages: 4194173
+[    0.043941] Policy zone: Normal
+[    0.044113] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.044487] software IO TLB: area num 8.
+[    0.063324] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+Poking KASLR using RDRAND RDTSC...
+[    0.063905] ftrace: allocating 52422 entries in 205 pages
+[    0.069685] ftrace: allocated 205 pages with 5 groups
+[    0.070522] Dynamic Preempt: voluntary
+[    0.070946] rcu: Preemptible hierarchical RCU implementation.
+[    0.071262] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=8.
+[    0.071624] 	Trampoline variant of Tasks RCU enabled.
+[    0.071892] 	Rude variant of Tasks RCU enabled.
+[    0.072130] 	Tracing variant of Tasks RCU enabled.
+[    0.072383] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.072783] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=8
+[    0.073140] RCU Tasks: Setting shift to 3 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=8.
+[    0.073601] RCU Tasks Rude: Setting shift to 3 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=8.
+[    0.074084] RCU Tasks Trace: Setting shift to 3 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=8.
+[    0.076364] NR_IRQS: 524544, nr_irqs: 488, preallocated irqs: 16
+[    0.076898] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.077342] Console: colour *CGA 80x25
+[    0.077562] printk: legacy console [ttyS0] enabled
+[    0.077562] printk: legacy console [ttyS0] enabled
+[    0.078075] printk: legacy bootconsole [earlyser0] disabled
+[    0.078075] printk: legacy bootconsole [earlyser0] disabled
+[    0.078682] ACPI: Core revision 20240827
+[    0.078970] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+[    0.079509] APIC: Switch to symmetric I/O mode setup
+[    0.079770] DMAR: Host address width 48
+[    0.079967] DMAR: DRHD base: 0x000000fed90000 flags: 0x0
+[    0.080249] DMAR: dmar0: reg_base_addr fed90000 ver 1:0 cap 80d2008c222f0686 ecap f42
+[    0.080761] x2apic enabled
+[    0.081047] APIC: Switched APIC routing to: physical x2apic
+[    0.081914] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.082260] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x1e71785e5dd, max_idle_ns: 440795244814 ns
+[    0.082839] Calibrating delay loop (skipped) preset value.. 4224.00 BogoMIPS (lpj=8448000)
+[    0.083368] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+[    0.086886] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+[    0.087178] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+[    0.087501] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[    0.087961] Spectre V2 : Mitigation: Enhanced / Automatic IBRS
+[    0.088251] Spectre V2 : Spectre v2 / SpectreRSB mitigation: Filling RSB on context switch
+[    0.088664] Spectre V2 : Spectre v2 / PBRSB-eIBRS: Retire a single CALL on VMEXIT
+[    0.089035] Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+[    0.089451] Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+[    0.089877] Register File Data Sampling: Mitigation: Clear Register File
+[    0.090221] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.090837] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.091164] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[    0.091497] x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+[    0.091901] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[    0.092218] x86/fpu: xstate_offset[9]:  832, xstate_sizes[9]:    8
+[    0.092535] x86/fpu: Enabled xstate features 0x207, context size is 840 bytes, using 'compacted' format.
+[    0.106863] Freeing SMP alternatives memory: 44K
+[    0.107148] pid_max: default: 32768 minimum: 301
+[    0.107413] LSM: initializing lsm=lockdown,capability,landlock,yama,apparmor,tomoyo,bpf,ima,evm
+[    0.107894] landlock: Up and running.
+[    0.108085] Yama: becoming mindful.
+[    0.108309] AppArmor: AppArmor initialized
+[    0.108528] TOMOYO Linux initialized
+[    0.108785] LSM support for eBPF active
+[    0.109022] Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.109425] Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.109998] smpboot: CPU0: 13th Gen Intel(R) Core(TM) i7-13700 (family: 0x6, model: 0xb7, stepping: 0x1)
+[    0.110586] Performance Events: unsupported p6 CPU model 183 no PMU driver, software events only.
+[    0.110836] signal: max sigframe size: 3632
+[    0.110836] rcu: Hierarchical SRCU implementation.
+[    0.110836] rcu: 	Max phase no-delay instances is 1000.
+[    0.110836] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.110836] NMI watchdog: Perf NMI watchdog permanently disabled
+[    0.110836] smp: Bringing up secondary CPUs ...
+[    0.110836] smpboot: x86: Booting SMP configuration:
+[    0.110836] .... node  #0, CPUs:      #1 #2 #3 #4 #5 #6 #7
+[    0.111103] smp: Brought up 1 node, 8 CPUs
+[    0.111658] smpboot: Total of 8 processors activated (33792.00 BogoMIPS)
+[    0.122528] node 0 deferred pages initialised in 12ms
+[    0.123818] Memory: 16130712K/16776692K available (18596K kernel code, 2849K rwdata, 14864K rodata, 4784K init, 4876K bss, 639276K reserved, 0K cma-reserved)
+[    0.124192] devtmpfs: initialized
+[    0.124192] x86/mm: Memory block size: 128MB
+[    0.127462] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.127462] futex hash table entries: 2048 (order: 5, 131072 bytes, linear)
+[    0.127838] pinctrl core: initialized pinctrl subsystem
+[    0.128689] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.129383] DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+[    0.129986] DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.131033] DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.131458] audit: initializing netlink subsys (disabled)
+[    0.131755] audit: type=2000 audit(1774854254.560:1): state=initialized audit_enabled=0 res=1
+[    0.131755] thermal_sys: Registered thermal governor 'fair_share'
+[    0.131916] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.132235] thermal_sys: Registered thermal governor 'step_wise'
+[    0.132543] thermal_sys: Registered thermal governor 'user_space'
+[    0.132855] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.133174] cpuidle: using governor ladder
+[    0.133174] cpuidle: using governor menu
+[    0.134845] NET: Registered PF_QIPCRTR protocol family
+[    0.135239] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.136145] PCI: ECAM [mem 0xb0000000-0xbfffffff] (base 0xb0000000) for domain 0000 [bus 00-ff]
+[    0.136604] PCI: ECAM [mem 0xb0000000-0xbfffffff] reserved as E820 entry
+[    0.136954] PCI: Using configuration type 1 for base access
+[    0.137374] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[    0.137374] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.137374] HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.138839] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.139187] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.139596] cryptd: max_cpu_qlen set to 1000
+[    0.139596] ACPI: Added _OSI(Module Device)
+[    0.139596] ACPI: Added _OSI(Processor Device)
+[    0.139596] ACPI: Added _OSI(3.0 _SCP Extensions)
+[    0.139751] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.140419] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    0.154923] ACPI: Interpreter enabled
+[    0.155184] ACPI: PM: (supports S0 S3 S4 S5)
+[    0.155428] ACPI: Using IOAPIC for interrupt routing
+[    0.155922] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    0.156648] PCI: Using E820 reservations for host bridge windows
+[    0.157027] ACPI: Enabled 2 GPEs in block 00 to 3F
+[    0.159603] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[    0.159947] acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI HPX-Type3]
+[    0.160456] acpi PNP0A08:00: _OSC: platform does not support [PCIeHotplug LTR]
+[    0.160869] acpi PNP0A08:00: _OSC: OS now controls [SHPCHotplug PME AER PCIeCapability]
+[    0.161363] PCI host bridge to bus 0000:00
+[    0.161590] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[    0.162051] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[    0.162425] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[    0.162839] pci_bus 0000:00: root bus resource [mem 0x80000000-0xafffffff window]
+[    0.163258] pci_bus 0000:00: root bus resource [mem 0xc0000000-0xfebfffff window]
+[    0.163670] pci_bus 0000:00: root bus resource [mem 0xe0000000000-0xe07ffffffff window]
+[    0.164121] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.164470] pci 0000:00:00.0: [8086:29c0] type 00 class 0x060000 conventional PCI endpoint
+[    0.165209] pci 0000:00:01.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
+[    0.166643] pci 0000:00:01.0: BAR 0 [io  0xc080-0xc09f]
+[    0.167859] pci 0000:00:01.0: BAR 1 [mem 0xfebc0000-0xfebc0fff]
+[    0.171335] pci 0000:00:01.0: BAR 4 [mem 0xe0000000000-0xe0000003fff 64bit pref]
+[    0.172831] pci 0000:00:01.0: ROM [mem 0xfeb80000-0xfebbffff pref]
+[    0.173482] pci 0000:00:02.0: [1af4:1009] type 00 class 0x000200 conventional PCI endpoint
+[    0.174839] pci 0000:00:02.0: BAR 0 [io  0xc000-0xc03f]
+[    0.175998] pci 0000:00:02.0: BAR 1 [mem 0xfebc1000-0xfebc1fff]
+[    0.179597] pci 0000:00:02.0: BAR 4 [mem 0xe0000004000-0xe0000007fff 64bit pref]
+[    0.181076] pci 0000:00:1f.0: [8086:2918] type 00 class 0x060100 conventional PCI endpoint
+[    0.181718] pci 0000:00:1f.0: quirk: [io  0x0600-0x067f] claimed by ICH6 ACPI/GPIO/TCO
+[    0.182219] pci 0000:00:1f.2: [8086:2922] type 00 class 0x010601 conventional PCI endpoint
+[    0.185222] pci 0000:00:1f.2: BAR 4 [io  0xc0a0-0xc0bf]
+[    0.186047] pci 0000:00:1f.2: BAR 5 [mem 0xfebc2000-0xfebc2fff]
+[    0.186998] pci 0000:00:1f.3: [8086:2930] type 00 class 0x0c0500 conventional PCI endpoint
+[    0.189887] pci 0000:00:1f.3: BAR 4 [io  0x0700-0x073f]
+[    0.190959] ACPI: PCI: Interrupt link LNKA configured for IRQ 10
+[    0.191326] ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+[    0.191684] ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+[    0.192037] ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+[    0.192395] ACPI: PCI: Interrupt link LNKE configured for IRQ 10
+[    0.192748] ACPI: PCI: Interrupt link LNKF configured for IRQ 10
+[    0.193101] ACPI: PCI: Interrupt link LNKG configured for IRQ 11
+[    0.193474] ACPI: PCI: Interrupt link LNKH configured for IRQ 11
+[    0.193813] ACPI: PCI: Interrupt link GSIA configured for IRQ 16
+[    0.194145] ACPI: PCI: Interrupt link GSIB configured for IRQ 17
+[    0.194481] ACPI: PCI: Interrupt link GSIC configured for IRQ 18
+[    0.194813] ACPI: PCI: Interrupt link GSID configured for IRQ 19
+[    0.194840] ACPI: PCI: Interrupt link GSIE configured for IRQ 20
+[    0.195174] ACPI: PCI: Interrupt link GSIF configured for IRQ 21
+[    0.195506] ACPI: PCI: Interrupt link GSIG configured for IRQ 22
+[    0.195839] ACPI: PCI: Interrupt link GSIH configured for IRQ 23
+[    0.196403] iommu: Default domain type: Passthrough
+[    0.196403] SCSI subsystem initialized
+[    0.196403] pps_core: LinuxPPS API ver. 1 registered
+[    0.196403] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.196403] PTP clock support registered
+[    0.196403] EDAC MC: Ver: 3.0.0
+[    0.199011] NetLabel: Initializing
+[    0.199011] NetLabel:  domain hash size = 128
+[    0.199093] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.199410] NetLabel:  unlabeled traffic allowed by default
+[    0.199729] PCI: Using ACPI for IRQ routing
+[    0.224541] vgaarb: loaded
+[    0.224541] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+[    0.224541] hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+[    0.230839] clocksource: Switched to clocksource kvm-clock
+[    0.230883] VFS: Disk quotas dquot_6.6.0
+[    0.230883] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.233018] AppArmor: AppArmor Filesystem Enabled
+[    0.233293] pnp: PnP ACPI init
+[    0.233543] system 00:05: [mem 0xb0000000-0xbfffffff window] has been reserved
+[    0.234047] pnp: PnP ACPI: found 6 devices
+[    0.240038] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[    0.240571] NET: Registered PF_INET protocol family
+[    0.241115] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.251651] tcp_listen_portaddr_hash hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    0.252158] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.252613] TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.253151] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[    0.253632] TCP: Hash tables configured (established 131072 bind 65536)
+[    0.254052] MPTCP token hash table entries: 16384 (order: 6, 393216 bytes, linear)
+[    0.254648] UDP hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    0.255045] UDP-Lite hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    0.255467] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.255785] NET: Registered PF_XDP protocol family
+[    0.256061] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+[    0.256401] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+[    0.256740] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+[    0.257118] pci_bus 0000:00: resource 7 [mem 0x80000000-0xafffffff window]
+[    0.257499] pci_bus 0000:00: resource 8 [mem 0xc0000000-0xfebfffff window]
+[    0.257879] pci_bus 0000:00: resource 9 [mem 0xe0000000000-0xe07ffffffff window]
+[    0.258338] PCI: CLS 0 bytes, default 64
+[    0.258584] PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+[    0.258954] software IO TLB: mapped [mem 0x000000007bfdf000-0x000000007ffdf000] (64MB)
+[    0.259694] RAPL PMU: API unit is 2^-32 Joules, 0 fixed counters, 10737418240 ms ovfl timer
+[    0.260395] pin_based_exec_ctrl 0x56
+[    0.260597] cpu_based_exec_ctrl 0x9401e176
+[    0.260823] cpu_based_2nd_exec_ctrl 0x410502a
+[    0.261077] vmexit_ctrl 0x3f7fff
+[    0.261257] vmentry_ctrl 0xf3ff
+[    0.261464] pkvm: mitigated CPU bug spectre_v1
+[    0.261721] pkvm: cannot mitigate CPU bug spectre_v2
+[    0.262011] pkvm: mitigated CPU bug spec_store_bypass
+[    0.262288] pkvm: mitigated CPU bug swapgs
+[    0.262515] pkvm: mitigated CPU bug bhi
+[    0.262727] pkvm: unmitigated cpu bug spectre_v2
+[    0.262986] pkvm: unmitigated cpu bug eibrs_pbrsb
+[    0.263246] pkvm: unmitigated cpu bug rfds
+[    0.263476] pkvm: unmitigated cpu bug ibpb_no_ret
+[    0.263736] pkvm: in total has 4 unmitigated cpu bugs
+[    0.264025] pkvm: allow pkvm to run with unmitigated CPU bugs
+[    0.264344] pkvm: to prevent pkvm running on such CPU, reboot with kvm-intel.pkvm_relax_cpu_bugs=false
+[    0.264904] unchecked MSR access error: RDMSR from 0x38f at rIP: 0xffffffff81149e7b (native_read_msr+0xb/0x40)
+[    0.264904] unchecked MSR access error: RDMSR from 0x38f at rIP: 0xffffffff81149e7b (native_read_msr+0xb/0x40)
+[    0.264909] Call Trace:
+[    0.264966] pkvm_host_deprivilege_cpu: CPU5 in guest mode
+[    0.264966] pkvm_host_deprivilege_cpu: CPU1 in guest mode
+[    0.264969] pkvm_host_deprivilege_cpu: CPU0 in guest mode
+[    0.265042] pkvm_host_deprivilege_cpu: CPU2 in guest mode
+[    0.265062] pkvm_host_deprivilege_cpu: CPU7 in guest mode
+[    0.265062] pkvm_host_deprivilege_cpu: CPU4 in guest mode
+[    0.265487] Call Trace:
+[    0.266084]  <IRQ>
+[    0.266221]  <IRQ>
+[    0.266523]  ? show_stack_regs+0x26/0x30
+[    0.266823]  ? show_stack_regs+0x26/0x30
+[    0.267124]  ? ex_handler_msr+0x12a/0x150
+[    0.267420]  ? ex_handler_msr+0x12a/0x150
+[    0.267716]  ? fixup_exception+0xc7/0x310
+[    0.268014]  ? fixup_exception+0xc7/0x310
+[    0.268152]  ? gp_try_fixup_and_notify+0x23/0xc0
+[    0.268266]  ? gp_try_fixup_and_notify+0x23/0xc0
+[    0.268387]  ? exc_general_protection+0x159/0x3f0
+[    0.268603]  ? exc_general_protection+0x159/0x3f0
+[    0.268821]  ? asm_exc_general_protection+0x2b/0x30
+[    0.268863]  ? asm_exc_general_protection+0x2b/0x30
+[    0.268863]  ? native_read_msr+0xb/0x40
+[    0.268863]  ? native_read_msr+0xb/0x40
+[    0.268863]  ? lapic_next_deadline+0x30/0x40
+[    0.268863]  ? ttwu_do_activate+0x89/0x230
+[    0.268863]  pkvm_host_deprivilege_cpu+0x661/0x1270
+[    0.268863]  pkvm_host_deprivilege_cpu+0x661/0x1270
+[    0.268863]  ? __pfx_pkvm_host_deprivilege_cpu+0x10/0x10
+[    0.268863]  ? __pfx_pkvm_host_deprivilege_cpu+0x10/0x10
+[    0.268863]  __flush_smp_call_function_queue+0x99/0x420
+[    0.268863]  __flush_smp_call_function_queue+0x99/0x420
+[    0.268863]  generic_smp_call_function_single_interrupt+0x17/0x20
+[    0.268863]  generic_smp_call_function_single_interrupt+0x17/0x20
+[    0.268863]  __sysvec_call_function+0x20/0xc0
+[    0.268863]  __sysvec_call_function+0x20/0xc0
+[    0.268863]  sysvec_call_function+0x7a/0xa0
+[    0.268863]  sysvec_call_function+0x7a/0xa0
+[    0.268863]  </IRQ>
+[    0.268863]  </IRQ>
+[    0.268863]  <TASK>
+[    0.268863]  <TASK>
+[    0.268863]  asm_sysvec_call_function+0x1f/0x30
+[    0.268863]  asm_sysvec_call_function+0x1f/0x30
+[    0.268863] RIP: 0010:pv_native_safe_halt+0xf/0x20
+[    0.268863] RIP: 0010:pv_native_safe_halt+0xf/0x20
+[    0.268863] Code: 22 d7 c3 cc cc cc cc 0f 1f 40 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 f3 0f 1e fa eb 07 0f 00 2d b5 ce 46 00 fb f4 <c3> cc cc cc cc 66 66 2e 0f 1f 84 00 00 00 00 00 90 90 90 90 90 90
+[    0.268863] Code: 22 d7 c3 cc cc cc cc 0f 1f 40 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 f3 0f 1e fa eb 07 0f 00 2d b5 ce 46 00 fb f4 <c3> cc cc cc cc 66 66 2e 0f 1f 84 00 00 00 00 00 90 90 90 90 90 90
+[    0.268863] RSP: 0000:ffffc900000e7ea0 EFLAGS: 00000212
+[    0.268863] RSP: 0000:ffffc900000cfea0 EFLAGS: 00000202
+[    0.268863] 
+[    0.268863] 
+[    0.268863] RAX: 0000000000000006 RBX: ffff888100818000 RCX: 0000000000000001
+[    0.268863] RAX: 0000000000000003 RBX: ffff888100398000 RCX: 0000000000000001
+[    0.268863] RDX: 0000000000000006 RSI: 0000000000000083 RDI: 0000000000006c5c
+[    0.268863] RDX: 0000000000000003 RSI: 0000000000000083 RDI: 0000000000019914
+[    0.268863] RBP: ffffc900000e7ea8 R08: 0000000000000001 R09: 0000000000000002
+[    0.268863] RBP: ffffc900000cfea8 R08: 0000000000000001 R09: 0000000000000002
+[    0.268863] R10: 0000000000000001 R11: 0000000000000000 R12: 0000000000000006
+[    0.268863] R10: 0000000000000001 R11: 0000000000000000 R12: 0000000000000003
+[    0.268863] R13: 0000000000000000 R14: 0000000000000000 R15: 0000000000000000
+[    0.268863] R13: 0000000000000000 R14: 0000000000000000 R15: 0000000000000000
+[    0.268863]  ? default_idle+0xd/0x20
+[    0.268863]  ? default_idle+0xd/0x20
+[    0.268863]  arch_cpu_idle+0xd/0x20
+[    0.268863]  arch_cpu_idle+0xd/0x20
+[    0.268863]  default_idle_call+0x34/0x100
+[    0.268863]  default_idle_call+0x34/0x100
+[    0.268863]  do_idle+0x1e6/0x230
+[    0.268863]  do_idle+0x1e6/0x230
+[    0.268863]  cpu_startup_entry+0x2d/0x30
+[    0.268863]  cpu_startup_entry+0x2d/0x30
+[    0.268863]  start_secondary+0x11d/0x140
+[    0.268863]  start_secondary+0x11d/0x140
+[    0.268863]  common_startup_64+0x13e/0x141
+[    0.268863]  common_startup_64+0x13e/0x141
+[    0.268863]  </TASK>
+[    0.268863]  </TASK>
+[    0.268863] pkvm_host_deprivilege_cpu: CPU6 in guest mode
+[    0.268863] pkvm_host_deprivilege_cpu: CPU3 in guest mode
+[    0.287149] pkvm_host_deprivilege_cpus: all cpus are in guest mode!
+[    0.340074] pkvm initialization done 0
+[    0.347677] CPU5 vmexit_reason: MSR_READ 0xc0010117
+[    0.349475] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x1e71785e5dd, max_idle_ns: 440795244814 ns
+[    0.350601] Initialise system trusted keyrings
+[    0.350841] Key type blacklist registered
+[    0.351190] workingset: timestamp_bits=36 max_order=22 bucket_order=0
+[    0.351527] zbud: loaded
+[    0.351780] fuse: init (API version 7.41)
+[    0.352019] 9p: Installing v9fs 9p2000 file system support
+[    0.352525] integrity: Platform Keyring initialized
+[    0.352794] integrity: Machine keyring initialized
+[    0.358876] Key type asymmetric registered
+[    0.359112] Asymmetric key parser 'x509' registered
+[    0.359959] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 245)
+[    0.360387] io scheduler mq-deadline registered
+[    0.361630] ledtrig-cpu: registered to indicate activity on CPUs
+[    0.361982] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    0.362378] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+[    0.362805] ACPI: button: Power Button [PWRF]
+[    0.363869] ACPI: \_SB_.GSIF: Enabled at IRQ 21
+[    0.364832] ACPI: \_SB_.GSIG: Enabled at IRQ 22
+[    0.365676] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    0.366191] 00:03: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    0.366961] lp: driver loaded but no devices found
+[    0.367318] ppdev: user-space parallel port driver
+[    0.367582] Linux agpgart interface v0.103
+[    0.367839] ACPI: bus type drm_connector registered
+[    0.368126] parport_pc 00:02: reported by Plug and Play ACPI
+[    0.368501] parport0: PC-style at 0x378, irq 7 [PCSPP,TRISTATE]
+[    0.466041] lp0: using parport0 (interrupt-driven).
+[    0.470934] Guest personality initialized and is inactive
+[    0.472234] VMCI host device registered (name=vmci, major=10, minor=125)
+[    0.473507] Initialized host personality
+[    0.474465] lpc_ich 0000:00:1f.0: I/O space for GPIO uninitialized
+[    0.476325] ACPI: \_SB_.GSIA: Enabled at IRQ 16
+[    0.478467] ahci 0000:00:1f.2: AHCI vers 0001.0000, 32 command slots, 1.5 Gbps, SATA mode
+[    0.480017] ahci 0000:00:1f.2: 6/6 ports implemented (port mask 0x3f)
+[    0.481233] ahci 0000:00:1f.2: flags: 64bit ncq only 
+[    0.484293] scsi host0: ahci
+[    0.485383] scsi host1: ahci
+[    0.486234] scsi host2: ahci
+[    0.486953] scsi host3: ahci
+[    0.487604] scsi host4: ahci
+[    0.488324] scsi host5: ahci
+[    0.488738] ata1: SATA max UDMA/133 abar m4096@0xfebc2000 port 0xfebc2100 irq 24 lpm-pol 0
+[    0.489729] ata2: SATA max UDMA/133 abar m4096@0xfebc2000 port 0xfebc2180 irq 24 lpm-pol 0
+[    0.490615] ata3: SATA max UDMA/133 abar m4096@0xfebc2000 port 0xfebc2200 irq 24 lpm-pol 0
+[    0.491408] ata4: SATA max UDMA/133 abar m4096@0xfebc2000 port 0xfebc2280 irq 24 lpm-pol 0
+[    0.492154] ata5: SATA max UDMA/133 abar m4096@0xfebc2000 port 0xfebc2300 irq 24 lpm-pol 0
+[    0.492825] ata6: SATA max UDMA/133 abar m4096@0xfebc2000 port 0xfebc2380 irq 24 lpm-pol 0
+[    0.494356] e1000: Intel(R) PRO/1000 Network Driver
+[    0.494675] e1000: Copyright (c) 1999-2006 Intel Corporation.
+[    0.495048] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+[    0.496052] serio: i8042 KBD port at 0x60,0x64 irq 1
+[    0.496330] serio: i8042 AUX port at 0x60,0x64 irq 12
+[    0.496683] mousedev: PS/2 mouse device common for all mice
+[    0.497055] input: PC Speaker as /devices/platform/pcspkr/input/input1
+[    0.497449] rtc_cmos 00:04: RTC can wake from S4
+[    0.497997] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input2
+[    0.498557] rtc_cmos 00:04: registered as rtc0
+[    0.498840] rtc_cmos 00:04: setting system clock to 2026-03-30T07:04:14 UTC (1774854254)
+[    0.499316] rtc_cmos 00:04: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+[    0.499772] iTCO_wdt iTCO_wdt.0.auto: Found a ICH9 TCO device (Version=2, TCOBASE=0x0660)
+[    0.499921] i801_smbus 0000:00:1f.3: SMBus using PCI interrupt
+[    0.500599] i2c i2c-0: Memory type 0x07 not supported yet, not instantiating SPD
+[    0.500647] iTCO_wdt iTCO_wdt.0.auto: initialized. heartbeat=30 sec (nowayout=0)
+[    0.501434] iTCO_vendor_support: vendor-support=0
+[    0.501703] intel_pstate: CPU model not supported
+[    0.502167] intel_rapl_msr: PL4 support detected.
+[    0.502687] NET: Registered PF_INET6 protocol family
+[    0.503296] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input5
+[    0.503978] Segment Routing with IPv6
+[    0.504072] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input4
+[    0.504220] In-situ OAM (IOAM) with IPv6
+[    0.504920] mip6: Mobile IPv6
+[    0.505089] NET: Registered PF_PACKET protocol family
+[    0.505402] 9pnet: Installing 9P2000 support
+[    0.506195] NET: Registered PF_VSOCK protocol family
+[    0.506479] mpls_gso: MPLS GSO support
+[    0.506695] CPU0 vmexit_reason: MSR_READ 0xc0011029
+[    0.507726] IPI shorthand broadcast: enabled
+[    0.508348] AES CTR mode by8 optimization enabled
+[    0.509587] sched_clock: Marking stable (508001427, 1568833)->(511124609, -1554349)
+[    0.510308] registered taskstats version 1
+[    0.510618] Loading compiled-in X.509 certificates
+[    0.521465] Loaded X.509 cert 'Build time autogenerated kernel key: 69987d9fe99708bb06f2656e0dbf05799f8221ed'
+[    0.522857] Demotion targets for Node 0: null
+[    0.523156] Key type .fscrypt registered
+[    0.523376] Key type fscrypt-provisioning registered
+[    0.524149] Key type encrypted registered
+[    0.524378] AppArmor: AppArmor sha256 policy hashing enabled
+[    0.524700] ima: No TPM chip found, activating TPM-bypass!
+[    0.525007] ima: Allocated hash algorithm: sha256
+[    0.525275] ima: No architecture policies found
+[    0.525532] evm: Initialising EVM extended attributes:
+[    0.525822] evm: security.selinux
+[    0.526022] evm: security.SMACK64 (disabled)
+[    0.526259] evm: security.SMACK64EXEC (disabled)
+[    0.526514] evm: security.SMACK64TRANSMUTE (disabled)
+[    0.526810] evm: security.SMACK64MMAP (disabled)
+[    0.527089] evm: security.apparmor
+[    0.527295] evm: security.ima
+[    0.527476] evm: security.capability
+[    0.527703] evm: HMAC attrs: 0x1
+[    0.530299] RAS: Correctable Errors collector initialized.
+[    0.537378] clk: Disabling unused clocks
+[    0.805010] ata6: SATA link down (SStatus 0 SControl 300)
+[    0.806147] ata4: SATA link down (SStatus 0 SControl 300)
+[    0.807270] ata3: SATA link up 1.5 Gbps (SStatus 113 SControl 300)
+[    0.808402] ata3.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+[    0.809257] ata3.00: applying bridge limits
+[    0.810100] ata3.00: configured for UDMA/100
+[    0.811318] ata2: SATA link down (SStatus 0 SControl 300)
+[    0.812309] ata5: SATA link down (SStatus 0 SControl 300)
+[    0.813319] ata1: SATA link up 1.5 Gbps (SStatus 113 SControl 300)
+[    0.813762] ata1.00: ATA-7: QEMU HARDDISK, 2.5+, max UDMA/100
+[    0.814001] ata1.00: 293601280 sectors, multi 16: LBA48 NCQ (depth 32)
+[    0.814235] ata1.00: applying bridge limits
+[    0.814434] ata1.00: configured for UDMA/100
+[    0.814816] scsi 0:0:0:0: Direct-Access     ATA      QEMU HARDDISK    2.5+ PQ: 0 ANSI: 5
+[    0.816717] sd 0:0:0:0: Attached scsi generic sg0 type 0
+[    0.816803] sd 0:0:0:0: [sda] 293601280 512-byte logical blocks: (150 GB/140 GiB)
+[    0.818219] scsi 2:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+[    0.818791] sd 0:0:0:0: [sda] Write Protect is off
+[    0.820466] sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[    0.821605] sd 0:0:0:0: [sda] Preferred minimum I/O size 512 bytes
+[    0.852272]  sda: sda1 sda2
+[    0.852884] sd 0:0:0:0: [sda] Attached SCSI disk
+[    0.877889] sr 2:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+[    0.878802] cdrom: Uniform CD-ROM driver Revision: 3.20
+[    0.910509] sr 2:0:0:0: Attached scsi generic sg1 type 5
+[    0.914752] EXT4-fs (sda2): INFO: recovery required on readonly filesystem
+[    0.915716] EXT4-fs (sda2): write access will be enabled during recovery
+[    1.009580] EXT4-fs (sda2): recovery complete
+[    1.009939] EXT4-fs (sda2): mounted filesystem 0ff11e24-f811-42fd-bd0d-bf7c4e9fe6d5 ro with ordered data mode. Quota mode: none.
+[    1.010410] VFS: Mounted root (ext4 filesystem) readonly on device 8:2.
+[    1.013797] Freeing unused decrypted memory: 2036K
+[    1.014443] Freeing unused kernel image (initmem) memory: 4784K
+[    1.014694] Write protecting the kernel read-only data: 36864k
+[    1.015370] Freeing unused kernel image (text/rodata gap) memory: 1884K
+[    1.015859] Freeing unused kernel image (rodata/data gap) memory: 1520K
+[    1.020494] x86/mm: Checked W+X mappings: passed, no W+X pages found.
+[    1.020786] Run /sbin/init as init process
+[    1.021847] Not activating Mandatory Access Control as /sbin/tomoyo-init does not exist.
+[    1.038729] systemd[1]: systemd 249.11-0ubuntu3.16 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[    1.039966] systemd[1]: Detected virtualization kvm.
+[    1.040168] systemd[1]: Detected architecture x86-64.
+
+Welcome to [1mUbuntu 22.04.5 LTS[0m!
+
+[    1.040791] systemd[1]: Hostname set to <ztevm>.
+[    1.084160] block sda: the capability attribute has been deprecated.
+[    1.311614] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[    1.318740] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[    1.334286] systemd[1]: Queued start job for default target Graphical Interface.
+[    1.374278] systemd[1]: Created slice Slice /system/modprobe.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/modprobe[0m.
+[    1.376724] systemd[1]: Created slice Slice /system/serial-getty.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/serial-getty[0m.
+[    1.379516] systemd[1]: Created slice User and Session Slice.
+[[0;32m  OK  [0m] Created slice [0;1;39mUser and Session Slice[0m.
+[    1.382117] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[[0;32m  OK  [0m] Started [0;1;39mForward Password R…uests to Wall Directory Watch[0m.
+[    1.385613] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+[[0;32m  OK  [0m] Set up automount [0;1;39mArbitrary…s File System Automount Point[0m.
+[    1.388419] systemd[1]: Reached target Slice Units.
+[[0;32m  OK  [0m] Reached target [0;1;39mSlice Units[0m.
+[    1.390002] systemd[1]: Reached target Mounting snaps.
+[[0;32m  OK  [0m] Reached target [0;1;39mMounting snaps[0m.
+[    1.391734] systemd[1]: Reached target Mounted snaps.
+[[0;32m  OK  [0m] Reached target [0;1;39mMounted snaps[0m.
+[    1.393423] systemd[1]: Reached target Local Verity Protected Volumes.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal Verity Protected Volumes[0m.
+[    1.394137] systemd[1]: Listening on Device-mapper event daemon FIFOs.
+[[0;32m  OK  [0m] Listening on [0;1;39mDevice-mapper event daemon FIFOs[0m.
+[    1.394799] systemd[1]: Listening on LVM2 poll daemon socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mLVM2 poll daemon socket[0m.
+[    1.395499] systemd[1]: Listening on multipathd control socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mmultipathd control socket[0m.
+[    1.396842] systemd[1]: Listening on fsck to fsckd communication Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mfsck to fsckd communication Socket[0m.
+[    1.398621] systemd[1]: Listening on initctl Compatibility Named Pipe.
+[[0;32m  OK  [0m] Listening on [0;1;39minitctl Compatibility Named Pipe[0m.
+[    1.400143] systemd[1]: Listening on Journal Audit Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Audit Socket[0m.
+[    1.401250] systemd[1]: Listening on Journal Socket (/dev/log).
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Socket (/dev/log)[0m.
+[    1.402580] systemd[1]: Listening on Journal Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Socket[0m.
+[    1.403733] systemd[1]: Listening on Network Service Netlink Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mNetwork Service Netlink Socket[0m.
+[    1.405723] systemd[1]: Listening on udev Control Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mudev Control Socket[0m.
+[    1.407089] systemd[1]: Listening on udev Kernel Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mudev Kernel Socket[0m.
+[    1.408473] systemd[1]: Mounting Huge Pages File System...
+         Mounting [0;1;39mHuge Pages File System[0m...
+[    1.409730] systemd[1]: Mounting POSIX Message Queue File System...
+         Mounting [0;1;39mPOSIX Message Queue File System[0m...
+[    1.411071] systemd[1]: Mounting Kernel Debug File System...
+         Mounting [0;1;39mKernel Debug File System[0m...
+[    1.412183] systemd[1]: Mounting Kernel Trace File System...
+         Mounting [0;1;39mKernel Trace File System[0m...
+[    1.413751] systemd[1]: Starting Journal Service...
+         Starting [0;1;39mJournal Service[0m...
+[    1.414856] systemd[1]: Starting Set the console keyboard layout...
+         Starting [0;1;39mSet the console keyboard layout[0m...
+[    1.415957] systemd[1]: Starting Create List of Static Device Nodes...
+         Starting [0;1;39mCreate List of Static Device Nodes[0m...
+[    1.417093] systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+         Starting [0;1;39mMonitoring of LVM…meventd or progress polling[0m...
+[    1.418571] systemd[1]: Starting Load Kernel Module configfs...
+         Starting [0;1;39mLoad Kernel Module configfs[0m...
+[    1.420128] systemd[1]: Starting Load Kernel Module drm...
+         Starting [0;1;39mLoad Kernel Module drm[0m...
+[    1.421166] systemd[1]: Starting Load Kernel Module efi_pstore...
+         Starting [0;1;39mLoad Kernel Module efi_pstore[0m...
+[    1.422466] systemd[1]: Starting Load Kernel Module fuse...
+         Starting [0;1;39mLoad Kernel Module fuse[0m...
+[    1.423602] systemd[1]: Condition check resulted in OpenVSwitch configuration for cleanup being skipped.
+[    1.424303] systemd[1]: Starting File System Check on Root Device...
+         Starting [0;1;39mFile System Check on Root Device[0m...
+[    1.425825] systemd[1]: Starting Load Kernel Modules...
+         Starting [0;1;39mLoad Kernel Modules[0m...
+[    1.426745] systemd[1]: Starting Coldplug All udev Devices...
+         Starting [0;1;39mColdplug All udev Devices[0m...
+[    1.427409] systemd[1]: Started Journal Service.
+[[0;32m  OK  [0m] Started [0;1;39mJournal Service[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mHuge Pages File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mPOSIX Message Queue File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Debug File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Trace File System[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate List of Static Device Nodes[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module configfs[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module drm[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module efi_pstore[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Module fuse[0m.
+         Mounting [0;1;39mFUSE Control File System[0m...
+         Mounting [0;1;39mKernel Configuration File System[0m...
+[[0;32m  OK  [0m] Started [0;1;39mFile System Check Daemon to report status[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mFile System Check on Root Device[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mFUSE Control File System[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mKernel Configuration File System[0m.
+         Starting [0;1;39mRemount Root and Kernel File Systems[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mLoad Kernel Modules[0m.
+         Starting [0;1;39mApply Kernel Variables[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mApply Kernel Variables[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mSet the console keyboard layout[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mColdplug All udev Devices[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRemount Root and Kernel File Systems[0m.
+         Activating swap [0;1;39m/swap.img[0m...
+         Starting [0;1;39mCloud-init: Local Stage (pre-network)[0m...
+         Starting [0;1;39mDevice-Mapper Multipath Device Controller[0m...
+         Starting [0;1;39mFlush Journal to Persistent Storage[0m...
+         Starting [0;1;39mLoad/Save Random Seed[0m...
+         Starting [0;1;39mCreate System Users[0m...
+[[0;32m  OK  [0m] Activated swap [0;1;39m/swap.img[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSwaps[0m.[    1.490766] module scsi_dh_alua: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+
+[[0;32m  OK  [0m] Finished [0;1;39mLoad/Save Random Seed[0m.
+[    1.496264] module scsi_dh_emc: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Finished [0;1;39mCreate System Users[0m.
+         Starting [0;1;39mCreate Static Device Nodes in /dev[0m...
+[    1.500282] module scsi_dh_rdac: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev[0m.
+         Starting [0;1;39mRule-based Manage…for Device Events and Files[0m...
+[    1.526004] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Started [0;1;39mRule-based Manager for Device Events and Files[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDispatch Password …ts to Console Directory Watch[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal Encrypted Volumes[0m.
+[    1.544829] module mac_hid: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.544962] module qemu_fw_cfg: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.546413] module qemu_fw_cfg: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Found device [0;1;39m/dev/ttyS0[0m.
+[    1.552143] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Reached target [0;1;39mPrinter Support[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mLoad/Save RF …itch Status /dev/rfkill Watch[0m.
+[    1.563019] module serio_raw: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.563056] module parport: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.563662] module i2c_mux: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.564392] module intel_rapl_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.564700] module serio_raw: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.564795] module lpc_ich: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.566305] module mac_hid: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.566668] module intel_gtt: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.566671] module cdrom: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Finished [0;1;39mFlush Journal to Persistent Storage[0m.
+[    1.573617] module intel_uncore: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.574829] module intel_uncore: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.575138] module intel_uncore: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.576844] module intel_cstate: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.577501] module intel_cstate: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.577799] module intel_cstate: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.579550] module rapl: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.579556] module rapl: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.579877] module rapl: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.579976] module intel_uncore: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.581385] module intel_cstate: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.583623] module rapl: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.584386] module netfs: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;1;31mFAILED[0m] Failed to start [0;1;39mDevice-Map…r Multipath Device C[    1.585650] module intel_uncore: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+ontroller[0m.[    1.585815] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.585848] module psmouse: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+
+[    1.585948] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.586963] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.587133] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.587222] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.587564] module intel_cstate: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.588092] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.588432] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.588616] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.588849] module rapl: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.589072] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.589259] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.589518] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.589752] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.589992] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.590141] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.590226] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.590973] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.591055] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.591074] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.591534] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.591763] module mac_hid: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.592071] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.592112] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.592270] module mac_hid: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.592394] module intel_uncore: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.592475] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.592722] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.593037] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.593450] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.593515] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.593533] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.593593] module intel_cstate: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.594056] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.594426] module mousedev: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.594560] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.594574] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.594900] module rapl: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.594963] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.595075] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.595098] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.595522] module mousedev: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.595522] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.595565] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.595938] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.596017] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.596021] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.596057] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.596137] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.596400] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.596515] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.596903] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.596938] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.597079] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.597408] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.598078] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.598182] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.598211] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.598455] module intel_uncore: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.598652] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.598696] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.598710] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.598772] module intel_uncore: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.598842] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.599137] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.599152] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.599203] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.599477] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.599623] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.599641] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.599866] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.599971] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.600305] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.600563] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.600638] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.600707] module gf128mul: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.600880] module intel_cstate: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.601058] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.601191] module gf128mul: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.601729] module crc32c_intel: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.601913] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.601999] module crc32c_intel: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.602176] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.602472] module gf128mul: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.602802] module gf128mul: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.603131] module intel_cstate: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.603417] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.603478] module mousedev: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.603550] module rapl: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.603769] module intel_tcc_cooling: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.604092] module crc32c_intel: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.604388] module rapl: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.604694] module intel_tcc_cooling: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.604723] module crc32c_intel: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.604833] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.605227] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.605496] module intel_tcc_cooling: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.605607] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.606467] module intel_tcc_cooling: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.606528] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.606951] module joydev: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.607007] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.607059] module pmt_class: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.607479] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.607547] module pmt_class: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.608013] module pmt_class: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.608142] module gf128mul: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.608381] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.608492] module intel_uncore_frequency_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.608573] module intel_uncore_frequency_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.608621] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.608889] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.608974] module pmt_class: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.609459] module intel_uncore_frequency_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.609585] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.609849] module intel_uncore_frequency_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.610084] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.610574] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.610595] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.610696] module intel_rapl_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.610875] module intel_rapl_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.610920] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.611110] module crc32c_intel: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.611429] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.611457] module intel_rapl_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.611537] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.612026] module sha1_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.612364] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.612436] module intel_rapl_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.612468] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.612960] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.613147] module intel_tcc_cooling: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.613794] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.613832] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.614093] module pmt_class: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.614346] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.614837] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.615119] module intel_uncore_frequency_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.615330] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.615362] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.615818] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.615851] module sha256_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.616041] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.616764] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.617351] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.617704] module intel_rapl_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.617922] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.618154] module gf128mul: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.618414] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.618983] module crc32c_intel: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.619342] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.619804] module sha512_ssse3: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.620708] module intel_tcc_cooling: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.620934] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.621439] module cryptd: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.622344] module pmt_class: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.622384] module gf128mul: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.623169] module crc32c_intel: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.623289] module gf128mul: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.624139] module intel_uncore_frequency_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.624486] module intel_tcc_cooling: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.624984] module crc32c_intel: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.626120] module pmt_class: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.626829] module intel_rapl_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.627022] module intel_tcc_cooling: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.627971] module pmt_class: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.628039] module intel_uncore_frequency_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.629886] module intel_rapl_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.631112] module intel_uncore_frequency_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+See 'systemctl status multipathd.service' for details.
+[    1.674481] module intel_rapl_common: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+         Starting [0;1;39mDevice-Mapper Multipath Device Controller[0m...
+[    1.704218] module scsi_dh_alua: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.705799] module scsi_dh_emc: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.707520] module scsi_dh_rdac: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.709475] cloud-init[427]: Cloud-init v. 25.2-0ubuntu1~22.04.1 running 'init-local' at Mon, 30 Mar 2026 07:04:15 +0000. Up 1.69 seconds.
+[    1.721152] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Local Stage (pre-network)[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Network[0m.
+         Starting [0;1;39mCloud-init: Network Stage[0m...
+         Starting [0;1;39mNetwork Configuration[0m...
+[    1.741461] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Configuration[0m.
+[[0;1;31mFAILED[0m] Failed to start [0;1;39mDevice-Map…r Multipath Device Controller[0m.
+See 'systemctl status multipathd.service' for details.
+         Starting [0;1;39mDevice-Mapper Multipath Device Controller[0m...
+[    1.769517] module scsi_dh_alua: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.771162] module scsi_dh_emc: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.772840] module scsi_dh_rdac: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.786536] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.806681] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;1;31mFAILED[0m] Failed to start [0;1;39mDevice-Map…r Multipath Device Controller[0m.
+See 'systemctl status multipathd.service' for details.
+         Starting [0;1;39mDevice-Mapper Multipath Device Controller[0m...
+[    1.848423] module scsi_dh_alua: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.850031] module scsi_dh_emc: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.851739] module scsi_dh_rdac: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.858663] cloud-init[456]: Cloud-init v. 25.2-0ubuntu1~22.04.1 running 'init' at Mon, 30 Mar 2026 07:04:15 +0000. Up 1.84 seconds.
+[    1.865300] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Finished [0;1;39mMonitoring of LVM… dmeventd or progress polling[0m.
+[    1.864710] cloud-init[456]: ci-info: ++++++++++++++++++++++++++++++++++++++Net device info++++++++++++++++++++++++++++++++++++++
+[    1.865583] cloud-init[456]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    1.866124] cloud-init[456]: ci-info: | Device |  Up  |          Address           |      Mask     | Scope  |     Hw-Address    |
+[    1.866673] cloud-init[456]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    1.867235] cloud-init[456]: ci-info: | enp0s1 | True |         10.0.2.15          | 255.255.255.0 | global | 52:54:00:12:34:56 |
+[    1.867781] cloud-init[456]: ci-info: | enp0s1 | True | fe80::5054:ff:fe12:3456/64 |       .       |  link  | 52:54:00:12:34:56 |
+[    1.868327] cloud-init[456]: ci-info: |   lo   | True |         127.0.0.1          |   255.0.0.0   |  host  |         .         |
+[    1.868879] cloud-init[456]: ci-info: |   lo   | True |          ::1/128           |       .       |  host  |         .         |
+[    1.869425] cloud-init[456]: ci-info: +--------+------+----------------------------+---------------+--------+-------------------+
+[    1.869988] cloud-init[456]: ci-info: ++++++++++++++++++++++++++++Route IPv4 info+++++++++++++++++++++++++++++
+[    1.870472] cloud-init[456]: ci-info: +-------+-------------+----------+-----------------+-----------+-------+
+[    1.870939] cloud-init[456]: ci-info: | Route | Destination | Gateway  |     Genmask     | Interface | Flags |
+[    1.871410] cloud-init[456]: ci-info: +-------+-------------+----------+-----------------+-----------+-------+
+[    1.871900] cloud-init[456]: ci-info: |   0   |   0.0.0.0   | 10.0.2.2 |     0.0.0.0     |   enp0s1  |   UG  |
+[    1.872366] cloud-init[456]: ci-info: |   1   |   10.0.2.0  | 0.0.0.0  |  255.255.255.0  |   enp0s1  |   U   |
+[    1.872852] cloud-init[456]: ci-info: |   2   |   10.0.2.2  | 0.0.0.0  | 255.255.255.255 |   enp0s1  |   UH  |
+[    1.873317] cloud-init[456]: ci-info: |   3   |   10.0.2.3  | 0.0.0.0  | 255.255.255.255 |   enp0s1  |   UH  |
+[    1.873785] cloud-init[456]: ci-info: +-------+-------------+----------+-----------------+-----------+-------+
+[    1.874249] cloud-init[456]: ci-info: +++++++++++++++++++Route IPv6 info+++++++++++++++++++
+[    1.874638] cloud-init[456]: ci-info: +-------+-------------+---------+-----------+-------+
+[    1.875026] cloud-init[456]: ci-info: | Route | Destination | Gateway | Interface | Flags |
+[    1.875416] cloud-init[456]: ci-info: +-------+-------------+---------+-----------+-------+
+[    1.875804] cloud-init[456]: ci-info: |   1   |  fe80::/64  |    ::   |   enp0s1  |   U   |
+[    1.876195] cloud-init[456]: ci-info: |   3   |  multicast  |    ::   |   enp0s1  |   U   |
+[    1.876653] cloud-init[456]: ci-info: +-------+-------------+---------+-----------+-------+
+[    1.884797] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;1;31mFAILED[0m] Failed to start [0;1;39mDevice-Map…r Multipath Device Controller[0m.
+See 'systemctl status multipathd.service' for details.
+         Starting [0;1;39mDevice-Mapper Multipath Device Controller[0m...
+[    1.914349] module scsi_dh_alua: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.915932] module scsi_dh_emc: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.917620] module scsi_dh_rdac: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    1.931160] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Network Stage[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mCloud-config availability[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mcloud-init hotplug hook socket[0m.
+[    1.950299] module dm_mod: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;1;31mFAILED[0m] Failed to start [0;1;39mDevice-Map…r Multipath Device Controller[0m.
+See 'systemctl status multipathd.service' for details.
+[[0;1;31mFAILED[0m] Failed to start [0;1;39mDevice-Map…r Multipath Device Controller[0m.
+See 'systemctl status multipathd.service' for details.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Local File Systems[0m.
+         Mounting [0;1;39m/mnt/shared[0m...
+         Mounting [0;1;39mPrepare /run/qemu…ack-load modules from there[0m...
+[[0;32m  OK  [0m] Mounted [0;1;39m/mnt/shared[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mPrepare /run/qemu …lback-load modules from there[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal File Systems[0m.
+         Starting [0;1;39mLoad AppArmor profiles[0m...
+         Starting [0;1;39mSet console font and keymap[0m...
+         Starting [0;1;39mCreate final runt…dir for shutdown pivot root[0m...
+         Starting [0;1;39mTell Plymouth To Write Out Runtime Data[0m...
+         Starting [0;1;39mQEMU KVM preparation - module, ksm, hugepages[0m...
+         Starting [0;1;39mSet Up Additional Binary Formats[0m...
+         Starting [0;1;39mCreate Volatile Files and Directories[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mSet console font and keymap[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate final runt…e dir for shutdown pivot root[0m.
+         Mounting [0;1;39mArbitrary Executable File Formats File System[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mTell Plymouth To Write Out Runtime Data[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mQEMU KVM preparation - module, ksm, hugepages[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Volatile Files and Directories[0m.
+[[0;32m  OK  [0m] Mounted [0;1;39mArbitrary Executable File Formats File System[0m.
+         Starting [0;1;39mNetwork Name Resolution[0m...
+         Starting [0;1;39mNetwork Time Synchronization[0m...
+         Starting [0;1;39mRecord System Boot/Shutdown in UTMP[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mSet Up Additional Binary Formats[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRecord System Boot/Shutdown in UTMP[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad AppArmor profiles[0m.
+         Starting [0;1;39mLoad AppArmor pro…managed internally by snapd[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mLoad AppArmor pro…s managed internally by snapd[0m.
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Time Synchronization[0m.
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Name Resolution[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork is Online[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mHost and Network Name Lookups[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Initialization[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily Cleanup of Temporary Directories[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPath Units[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Time Set[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily apt download activities[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily apt upgrade and clean activities[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDaily dpkg database backup timer[0m.
+[[0;32m  OK  [0m] Started [0;1;39mPeriodic ext4 Onli…ata Check for All Filesystems[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDiscard unused blocks once a week[0m.
+[[0;32m  OK  [0m] Started [0;1;39mMessage of the Day[0m.
+[[0;32m  OK  [0m] Started [0;1;39mPodman auto-update timer[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mTimer Units[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mD-Bus System Message Bus Socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mOpen-iSCSI iscsid Socket[0m.
+         Starting [0;1;39mHelper to install lxd snap on demand[0m...
+[[0;32m  OK  [0m] Listening on [0;1;39mPodman API Socket[0m.
+         Starting [0;1;39mSocket activation for snappy daemon[0m...
+[[0;32m  OK  [0m] Listening on [0;1;39mUUID daemon activation socket[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Remote File Systems[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mRemote File Systems[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mAvailability of block devices[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mHelper to install lxd snap on demand[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mSocket activation for snappy daemon[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mSocket Units[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mBasic System[0m.
+         Starting [0;1;39mLSB: automatic crash report generation[0m...
+[[0;32m  OK  [0m] Started [0;1;39mD-Bus System Message Bus[0m.
+         Starting [0;1;39mRemove Stale Onli…t4 Metadata Check Snapshots[0m...
+         Starting [0;1;39mRecord successful boot for GRUB[0m...
+         Starting [0;1;39mDispatcher daemon for systemd-networkd[0m...
+         Starting [0;1;39mPodman auto-update service[0m...
+         Starting [0;1;39mPodman Start All …estart Policy Set To Always[0m...
+         Starting [0;1;39mPodman API Service[0m...
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Logins[0m.
+         Starting [0;1;39mWait until snapd is fully seeded[0m...
+         Starting [0;1;39mSnap Daemon[0m...
+         Starting [0;1;39mOpenBSD Secure Shell server[0m...
+         Starting [0;1;39mUser Login Management[0m...
+         Starting [0;1;39mPermit User Sessions[0m...
+[[0;32m  OK  [0m] Started [0;1;39mPodman API Service[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mPermit User Sessions[0m.
+         Starting [0;1;39mHold until boot process finishes up[0m...
+         Starting [0;1;39mTerminate Plymouth Boot Screen[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mHold until boot process finishes up[0m.
+[[0;32m  OK  [0m] Started [0;1;39mSerial Getty on ttyS0[0m.
+         Starting [0;1;39mSet console scheme[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mSet console scheme[0m.
+[[0;32m  OK  [0m] Created slice [0;1;39mSlice /system/getty[0m.
+[[0;32m  OK  [0m] Started [0;1;39mGetty on tty1[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLogin Prompts[0m.
+[[0;32m  OK  [0m] Started [0;1;39mLSB: automatic crash report generation[0m.
+[[0;32m  OK  [0m] Started [0;1;39mOpenBSD Secure Shell server[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mTerminate Plymouth Boot Screen[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRecord successful boot for GRUB[0m.
+         Starting [0;1;39mGRUB failed boot detection[0m...
+[[0;32m  OK  [0m] Started [0;1;39mUser Login Management[0m.
+[[0;32m  OK  [0m] Started [0;1;39mUnattended Upgrades Shutdown[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mGRUB failed boot detection[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mRemove Stale Onli…ext4 Metadata Check Snapshots[0m.
+[[0;32m  OK  [0m] Started [0;1;39mDispatcher daemon for systemd-networkd[0m.
+[    2.183273] module overlay: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    2.198009] module overlay: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    2.204216] module loop: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[    2.210410] module overlay: .gnu.linkonce.this_module section size must match the kernel's built struct module size at run time
+[[0;1;31mFAILED[0m] Failed to start [0;1;39mPodman auto-update service[0m.
+See 'systemctl status podman-auto-update.service' for details.
+[[0;1;31mFAILED[0m] Failed to start [0;1;39mPodman Sta… Restart Policy Set To Always[0m.
+See 'systemctl status podman-restart.service' for details.
+[[0;32m  OK  [0m] Started [0;1;39mSnap Daemon[0m.
+         Starting [0;1;39mTime & Date Service[0m...
+[[0;32m  OK  [0m] Started [0;1;39mTime & Date Service[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mWait until snapd is fully seeded[0m.
+         Starting [0;1;39mCloud-init: Config Stage[0m...
+[[0;32m  OK  [0m] Reached target [0;1;39mMulti-User System[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mGraphical Interface[0m.
+         Starting [0;1;39mRecord Runlevel Change in UTMP[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mRecord Runlevel Change in UTMP[0m.
+[    2.520280] cloud-init[666]: Cloud-init v. 25.2-0ubuntu1~22.04.1 running 'modules:config' at Mon, 30 Mar 2026 07:04:16 +0000. Up 2.49 seconds.
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Config Stage[0m.
+         Starting [0;1;39mCloud-init: Final Stage[0m...
+[    2.726622] cloud-init[671]: Cloud-init v. 25.2-0ubuntu1~22.04.1 running 'modules:final' at Mon, 30 Mar 2026 07:04:17 +0000. Up 2.70 seconds.
+[    2.739095] cloud-init[671]: Cloud-init v. 25.2-0ubuntu1~22.04.1 finished at Mon, 30 Mar 2026 07:04:17 +0000. Datasource DataSourceNone.  Up 2.73 seconds
+[[0;32m  OK  [0m] Finished [0;1;39mCloud-init: Final Stage[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mCloud-init target[0m.
+
+Ubuntu 22.04.5 LTS ztevm ttyS0
+
+ztevm login: qemu-system-x86_64: terminating on signal 1 from pid 126856 (sudo)
+make[1]: 离开目录“/home/dell/paper/pkvm-ia/work”

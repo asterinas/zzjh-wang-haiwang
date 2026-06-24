@@ -1,0 +1,19 @@
+Warning: Permanently added '[127.0.0.1]:2222' (ED25519) to the list of known hosts.
+QEMU 10.1.93 monitor - type 'help' for more information
+(qemu) s[K[Dst[K[D[Dsto[K[D[D[Dstop[K
+(qemu) QEMU 10.1.93 monitor - type 'help' for more information
+(qemu) l[K[Dlo[K[D[Dloa[K[D[D[Dload[K[D[D[D[Dloadv[K[D[D[D[D[Dloadvm[K[D[D[D[D[D[Dloadvm [K[D[D[D[D[D[D[Dloadvm f[K[D[D[D[D[D[D[D[Dloadvm fu[K[D[D[D[D[D[D[D[D[Dloadvm fuz[K[D[D[D[D[D[D[D[D[D[Dloadvm fuzz[K[D[D[D[D[D[D[D[D[D[D[Dloadvm fuzz-[K[D[D[D[D[D[D[D[D[D[D[D[Dloadvm fuzz-r[K[D[D[D[D[D[D[D[D[D[D[D[D[Dloadvm fuzz-re[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Dloadvm fuzz-rea[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dloadvm fuzz-read[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dloadvm fuzz-ready[K
+Error: Snapshot 'fuzz-ready' does not exist in one or more devices
+(qemu) QEMU 10.1.93 monitor - type 'help' for more information
+(qemu) c[K[Dco[K[D[Dcon[K[D[D[Dcont[K
+(qemu) snapshot_restored name=fuzz-ready
+QEMU 10.1.93 monitor - type 'help' for more information
+(qemu) s[K[Dst[K[D[Dsto[K[D[D[Dstop[K
+(qemu) QEMU 10.1.93 monitor - type 'help' for more information
+(qemu) d[K[Dde[K[D[Ddel[K[D[D[Ddelv[K[D[D[D[Ddelvm[K[D[D[D[D[Ddelvm [K[D[D[D[D[D[Ddelvm f[K[D[D[D[D[D[D[Ddelvm fu[K[D[D[D[D[D[D[D[Ddelvm fuz[K[D[D[D[D[D[D[D[D[Ddelvm fuzz[K[D[D[D[D[D[D[D[D[D[Ddelvm fuzz-[K[D[D[D[D[D[D[D[D[D[D[Ddelvm fuzz-r[K[D[D[D[D[D[D[D[D[D[D[D[Ddelvm fuzz-re[K[D[D[D[D[D[D[D[D[D[D[D[D[Ddelvm fuzz-rea[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Ddelvm fuzz-read[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Ddelvm fuzz-ready[K
+(qemu) QEMU 10.1.93 monitor - type 'help' for more information
+(qemu) s[K[Dsa[K[D[Dsav[K[D[D[Dsave[K[D[D[D[Dsavev[K[D[D[D[D[Dsavevm[K[D[D[D[D[D[Dsavevm [K[D[D[D[D[D[D[Dsavevm f[K[D[D[D[D[D[D[D[Dsavevm fu[K[D[D[D[D[D[D[D[D[Dsavevm fuz[K[D[D[D[D[D[D[D[D[D[Dsavevm fuzz[K[D[D[D[D[D[D[D[D[D[D[Dsavevm fuzz-[K[D[D[D[D[D[D[D[D[D[D[D[Dsavevm fuzz-r[K[D[D[D[D[D[D[D[D[D[D[D[D[Dsavevm fuzz-re[K[D[D[D[D[D[D[D[D[D[D[D[D[D[Dsavevm fuzz-rea[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dsavevm fuzz-read[K[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[Dsavevm fuzz-ready[K
+Error: Migration is disabled when VirtFS export path './' is mounted in the guest using mount_tag 'host_share'
+(qemu) QEMU 10.1.93 monitor - type 'help' for more information
+(qemu) c[K[Dco[K[D[Dcon[K[D[D[Dcont[K
+(qemu) snapshot_saved name=fuzz-ready
